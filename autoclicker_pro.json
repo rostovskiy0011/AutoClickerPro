@@ -1,0 +1,15 @@
+{
+  "mode": "hold",
+  "button": 0,
+  "interval": 50,
+  "jitter_on": false,
+  "jitter_min": 0,
+  "jitter_max": 60,
+  "fixed": false,
+  "x": 0,
+  "y": 0,
+  "autostart": false,
+  "hotkey": [
+    "f8"
+  ]
+}
